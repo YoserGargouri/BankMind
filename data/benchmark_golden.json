@@ -1,0 +1,786 @@
+[
+  {
+    "id": "q001",
+    "question": "Quel est le niveau minimum du ratio de liquidité que les banques doivent respecter depuis 2019 ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2014-14-fr",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "58ccffd1-c7ab-5fe4-91be-c670f78e206d"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q002",
+    "question": "Quels actifs composent les actifs liquides pour le calcul du ratio de liquidité ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2014-14-fr",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "a4a36df3-720d-5c0c-aab3-f91993ee7f13"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q003",
+    "question": "Que doivent faire les banques dont le ratio crédits sur dépôts dépasse 120 % ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2018-10-fr",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "905865f7-4a8b-5b03-af81-1cf3526d0cf5"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q004",
+    "question": "Une banque doit-elle délivrer un accusé de réception pour chaque réclamation d'un client ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2022-08-fr",
+        "article": "8"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "a921f6d8-ccb9-5518-9a87-4540be1d9df5"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q005",
+    "question": "Qu'est-ce qu'un financement Mourabaha ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2019-08-fr",
+        "article": "4"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "46717ada-26e7-5dbc-9bcc-3af6090969bd"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q006",
+    "question": "Quelles formes peuvent prendre les opérations bancaires islamiques ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2019-08-fr",
+        "article": "2"
+      },
+      {
+        "doc_id": "bct-recueil--loi-2016-48",
+        "article": "11"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "2baf68c9-060d-5bc9-869d-dbeb6eafb0bd",
+      "1a64ac4f-f81e-537b-8f3b-3aea2aecec85"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q007",
+    "question": "Quelle part du bénéfice de l'exercice 2025 les banques peuvent-elles distribuer en dividendes ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2026-03-fr",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "1fe3df30-581a-5aff-bf4e-e6da3f81363d"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q008",
+    "question": "Dans quels cas l'accord préalable de la Banque Centrale est-il requis pour distribuer des dividendes ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2026-03-fr",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "904a63b7-07a7-5205-98c4-0b74c21f0ca7"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q009",
+    "question": "Comment sont définies les créances non performantes ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2022-01-fr",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "073ad054-4ff5-56aa-b83a-c8d7cd4b7487",
+      "d2e85401-8d87-5b51-a883-6be504657311"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q010",
+    "question": "Quelle circulaire a remplacé la circulaire 2007-18 relative aux chèques ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2024-14-fr",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "f3d47cb3-97f6-5c97-b0ee-ccfdd725ebdb"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q011",
+    "question": "Comment déposer à distance une demande d'autorisation d'opération de change ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2025-12-fr",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "2df5b620-f384-5aa4-9bbd-72ffe088dbf7"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q012",
+    "question": "Quel est l'objectif principal de la Banque Centrale de Tunisie ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-recueil--loi-2016-35",
+        "article": "7"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "0dfb2ac3-8cc4-5039-8bf5-41b8bb7a21e3"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q013",
+    "question": "Qu'est-ce qu'une opération de leasing ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-recueil--loi-94-89",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "81bee7d9-2c1d-5d50-b61e-5654d19d1526"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q014",
+    "question": "Quand un prêt est-il considéré comme consenti à un taux d'intérêt excessif ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-recueil--loi-99-64",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "1f2e9edf-5b9f-524a-b63e-c591ef30da8e"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q015",
+    "question": "Quels services un établissement de paiement est-il autorisé à fournir à ses clients ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2026-10-fr",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "850f3cb3-31ec-5f88-957a-dcc00ad6c284",
+      "ba3fcc91-99a6-5356-9105-2894bc5a3148"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q016",
+    "question": "article 2 de la loi 2016-48",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-recueil--loi-2016-48",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "42b90152-c0c4-5174-9620-b968261688e1"
+    ],
+    "tags": [
+      "reference"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q017",
+    "question": "Est-ce que ma banque peut me faire payer le traitement de ma plainte ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2022-08-fr",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "2d9750fc-56a4-5bf9-bb5d-8a2e5d6a0ee7"
+    ],
+    "tags": [
+      "paraphrase"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q018",
+    "question": "Quel est le taux d'endettement maximum accepté pour un crédit aux particuliers ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "synth-politique-credit-fr",
+        "article": "3"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "b38e256b-ec14-5c63-b55a-1792fb733f95"
+    ],
+    "tags": [
+      "interne"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q019",
+    "question": "Qui peut décider d'un crédit de 150 000 dinars ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "synth-politique-credit-fr",
+        "article": "6"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "f8f79c4d-73bd-5056-9b95-4a52f8ced442"
+    ],
+    "tags": [
+      "interne"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "q020",
+    "question": "Quelles provisions collectives les banques doivent-elles constituer ?",
+    "lang": "fr",
+    "subset": "fr->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2023-02-fr",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "f2d2e9e9-73be-5b8a-987b-b1063edba8fa"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "a001",
+    "question": "ما هي إجراءات تأجيل أقساط القروض الممنوحة للأفراد بسبب أزمة الكورونا؟",
+    "lang": "ar",
+    "subset": "ar->ar",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2020-07-ar",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "7bebea0e-a3b0-5da0-91b1-3e4b586968ec"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "a002",
+    "question": "هل يمكن تأجيل خلاص أقساط قروض المؤسسات والمهنيين خلال أزمة الكورونا؟",
+    "lang": "ar",
+    "subset": "ar->ar",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2020-06-ar",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "a5ed20ab-7ccb-57a8-bb5c-d6a486689f6c"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "a003",
+    "question": "ما هو الحد الأقصى لنسبة التداين عند إسناد قرض لفرد؟",
+    "lang": "ar",
+    "subset": "ar->ar",
+    "relevant": [
+      {
+        "doc_id": "synth-politique-credit-ar",
+        "article": "3"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "b770cef5-7c84-54f8-8678-d5e4b69ae3dd"
+    ],
+    "tags": [
+      "interne"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "a004",
+    "question": "ما هي المدة القصوى لقروض السكن؟",
+    "lang": "ar",
+    "subset": "ar->ar",
+    "relevant": [
+      {
+        "doc_id": "synth-politique-credit-ar",
+        "article": "4"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "34bfe8a3-1d6c-500b-aec6-838618463e2c"
+    ],
+    "tags": [
+      "interne"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "a005",
+    "question": "ما هي الضمانات المطلوبة لقرض السكن؟",
+    "lang": "ar",
+    "subset": "ar->ar",
+    "relevant": [
+      {
+        "doc_id": "synth-politique-credit-ar",
+        "article": "5"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "188354d1-48a9-5878-b9aa-73ac606c66c5"
+    ],
+    "tags": [
+      "interne"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "a006",
+    "question": "في أي حدود يمكن لمدير الفرع أن يقرر إسناد قرض؟",
+    "lang": "ar",
+    "subset": "ar->ar",
+    "relevant": [
+      {
+        "doc_id": "synth-politique-credit-ar",
+        "article": "6"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "8fe61ec2-d4a8-5f6e-ab39-d96733ecb0ce"
+    ],
+    "tags": [
+      "interne"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "a007",
+    "question": "متى يصنف القرض ضمن الديون غير المنتجة؟",
+    "lang": "ar",
+    "subset": "ar->ar",
+    "relevant": [
+      {
+        "doc_id": "synth-politique-credit-ar",
+        "article": "7"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "6d301990-9cb3-5dcc-a30b-13c8f1dbbb64"
+    ],
+    "tags": [
+      "interne"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "a008",
+    "question": "الفصل 3 من المنشور عدد 7 لسنة 2020",
+    "lang": "ar",
+    "subset": "ar->ar",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2020-07-ar",
+        "article": "3"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "2f625525-8b45-5474-8e29-74bb6fdd735f"
+    ],
+    "tags": [
+      "reference"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "a009",
+    "question": "ما هو الإجراء الاستثنائي المتعلق بمؤشر القروض على الودائع سنة 2020؟",
+    "lang": "ar",
+    "subset": "ar->ar",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2020-06-ar",
+        "article": "4"
+      },
+      {
+        "doc_id": "bct-circ-2020-07-ar",
+        "article": "4"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "a494d4c1-8de6-5acb-90d9-b7e86fc6695d",
+      "1a6965b9-4c39-5bca-a6c2-01e704a732bb"
+    ],
+    "tags": [],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "x001",
+    "question": "Report des échéances des crédits aux particuliers pendant la crise du Covid-19",
+    "lang": "fr",
+    "subset": "fr->ar",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2020-07-ar",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "7bebea0e-a3b0-5da0-91b1-3e4b586968ec"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "x002",
+    "question": "Report des échéances des crédits aux entreprises et aux professionnels face au coronavirus",
+    "lang": "fr",
+    "subset": "fr->ar",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2020-06-ar",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "a5ed20ab-7ccb-57a8-bb5c-d6a486689f6c"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "x003",
+    "question": "Les banques peuvent-elles accorder le report d'échéances aux particuliers classés 2 et 3 ?",
+    "lang": "fr",
+    "subset": "fr->ar",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2020-07-ar",
+        "article": "3"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "2f625525-8b45-5474-8e29-74bb6fdd735f"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "x004",
+    "question": "Suspension temporaire des règles du ratio crédits/dépôts pendant la crise sanitaire de 2020",
+    "lang": "fr",
+    "subset": "fr->ar",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2020-06-ar",
+        "article": "4"
+      },
+      {
+        "doc_id": "bct-circ-2020-07-ar",
+        "article": "4"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "a494d4c1-8de6-5acb-90d9-b7e86fc6695d",
+      "1a6965b9-4c39-5bca-a6c2-01e704a732bb"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "y001",
+    "question": "ما هي النسبة الدنيا لمؤشر السيولة التي يجب على البنوك احترامها؟",
+    "lang": "ar",
+    "subset": "ar->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2014-14-fr",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "58ccffd1-c7ab-5fe4-91be-c670f78e206d"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "y002",
+    "question": "ما هي العمليات البنكية الإسلامية حسب القانون عدد 48 لسنة 2016؟",
+    "lang": "ar",
+    "subset": "ar->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-recueil--loi-2016-48",
+        "article": "11"
+      },
+      {
+        "doc_id": "bct-circ-2019-08-fr",
+        "article": "2"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "1a64ac4f-f81e-537b-8f3b-3aea2aecec85",
+      "2baf68c9-060d-5bc9-869d-dbeb6eafb0bd"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "y003",
+    "question": "ما هو تعريف التمويل بالمرابحة؟",
+    "lang": "ar",
+    "subset": "ar->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2019-08-fr",
+        "article": "4"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "46717ada-26e7-5dbc-9bcc-3af6090969bd"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "y004",
+    "question": "ما هي النسبة القصوى لتوزيع الأرباح بعنوان سنة 2025؟",
+    "lang": "ar",
+    "subset": "ar->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2026-03-fr",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "1fe3df30-581a-5aff-bf4e-e6da3f81363d"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "y005",
+    "question": "ما هو الهدف الرئيسي للبنك المركزي التونسي؟",
+    "lang": "ar",
+    "subset": "ar->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-recueil--loi-2016-35",
+        "article": "7"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "0dfb2ac3-8cc4-5039-8bf5-41b8bb7a21e3"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "y006",
+    "question": "هل يجب على البنك تسليم إشعار بالاستلام عند كل تشكي من الحريف؟",
+    "lang": "ar",
+    "subset": "ar->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-circ-2022-08-fr",
+        "article": "8"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "a921f6d8-ccb9-5518-9a87-4540be1d9df5"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  },
+  {
+    "id": "y007",
+    "question": "ما هو الإيجار المالي (الليزينغ)؟",
+    "lang": "ar",
+    "subset": "ar->fr",
+    "relevant": [
+      {
+        "doc_id": "bct-recueil--loi-94-89",
+        "article": "1"
+      }
+    ],
+    "relevant_chunk_ids": [
+      "81bee7d9-2c1d-5d50-b61e-5654d19d1526"
+    ],
+    "tags": [
+      "translingue"
+    ],
+    "author": "brouillon",
+    "validated_by": ""
+  }
+]
