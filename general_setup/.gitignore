@@ -1,0 +1,48 @@
+# Secrets (−3 points par secret commité)
+.env
+.env.*
+!.env.example
+frontend/.env.local
+!frontend/.env.local.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Données générées (reproductibles par les scripts)
+data/interim/
+data/processed/
+data/bm25/
+data/eval/
+qdrant_storage/
+hf_cache/
+
+# PDF bruts : décommenter si le dossier devient trop lourd pour Git
+# data/raw/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/next-env.d.ts
+frontend/tsconfig.tsbuildinfo
+
+# Divers
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Base SQLite locale (développement sans PostgreSQL)
+*.db

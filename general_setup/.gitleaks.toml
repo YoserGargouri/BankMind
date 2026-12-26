@@ -1,0 +1,7 @@
+# Fichiers d'exemple : ils contiennent des valeurs factices (« change-me »), jamais de vrais secrets.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "fichiers d'exemple"
+paths = ['''\.env\.example$''', '''k8s/02-secret\.example\.yaml$''', '''frontend/\.env\.local\.example$''']
