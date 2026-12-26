@@ -1,0 +1,106 @@
+# Pile complète : Qdrant + PostgreSQL + API + interface.
+#
+#   cp .env.example .env                                     # puis changer les mots de passe
+#   docker compose -f docker-compose.prod.yml up --build -d
+#   docker compose -f docker-compose.prod.yml run --rm ingest  # 1re fois : remplit Qdrant
+#
+# Le premier démarrage de l'API télécharge bge-m3 et le reranker (≈ 4,5 Go) dans le
+# volume hf_cache : compter plusieurs minutes avant l'état « healthy ».
+name: bankmind-prod
+
+x-api-env: &api-env
+  DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-bankmind}:${POSTGRES_PASSWORD:?définir POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-bankmind}
+  QDRANT_URL: http://qdrant:6333
+  QDRANT_COLLECTION: ${QDRANT_COLLECTION:-bankmind_chunks}
+  EMBEDDING_BACKEND: ${EMBEDDING_BACKEND:-bge-m3}
+  RERANKER_BACKEND: ${RERANKER_BACKEND:-bge}
+  CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3000}
+  INTERNAL_API_KEY: ${INTERNAL_API_KEY:-}
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+
+services:
+  qdrant:
+    image: qdrant/qdrant:${QDRANT_IMAGE_TAG:-v1.14.0}
+    restart: unless-stopped
+    volumes:
+      - qdrant_data:/qdrant/storage
+    ports:
+      - "6333:6333"
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-bankmind}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?définir POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB:-bankmind}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-bankmind} -d ${POSTGRES_DB:-bankmind}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build: .
+    image: bankmind-api:latest
+    restart: unless-stopped
+    environment: *api-env
+    volumes:
+      - hf_cache:/models
+      - ./data:/app/data:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      qdrant:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys, urllib.request; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=4).status == 200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 600s
+    deploy:
+      resources:
+        limits:
+          memory: 6g
+
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        NEXT_PUBLIC_API_URL: ${PUBLIC_API_URL:-http://localhost:8000}
+    image: bankmind-frontend:latest
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # Ingestion à la demande : docker compose -f docker-compose.prod.yml run --rm ingest
+  ingest:
+    image: bankmind-api:latest
+    profiles: ["tools"]
+    environment: *api-env
+    command: ["python", "scripts/ingest.py"]
+    volumes:
+      - hf_cache:/models
+      - ./data:/app/data
+      - ./docs:/app/docs
+    depends_on:
+      qdrant:
+        condition: service_healthy
+
+volumes:
+  qdrant_data:
+  postgres_data:
+  hf_cache:

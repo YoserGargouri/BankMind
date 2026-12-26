@@ -1,0 +1,90 @@
+# Poids des modèles et chunks.jsonl sur des volumes partagés (ReadWriteMany) :
+# l'image reste légère et les répliques ajoutées par le HPA démarrent sans retélécharger.
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: models
+  namespace: bankmind
+spec:
+  accessModes: [ReadWriteMany]
+  resources: { requests: { storage: 10Gi } }
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: corpus
+  namespace: bankmind
+spec:
+  accessModes: [ReadWriteMany]
+  resources: { requests: { storage: 1Gi } }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api
+  namespace: bankmind
+spec:
+  replicas: 1
+  selector:
+    matchLabels: { app: api }
+  template:
+    metadata:
+      labels: { app: api }
+    spec:
+      securityContext: { runAsNonRoot: true, runAsUser: 10001, fsGroup: 10001 }
+      containers:
+        - name: api
+          image: ghcr.io/OWNER/bankmind-api:latest
+          ports: [{ containerPort: 8000 }]
+          envFrom:
+            - configMapRef: { name: bankmind-config }
+          env:
+            - name: DATABASE_URL
+              valueFrom: { secretKeyRef: { name: bankmind-secrets, key: DATABASE_URL } }
+            - name: INTERNAL_API_KEY  # facultatif : accès aux documents internes
+              valueFrom: { secretKeyRef: { name: bankmind-secrets, key: INTERNAL_API_KEY, optional: true } }
+          resources:
+            requests: { cpu: "1", memory: 4Gi }
+            limits: { memory: 6Gi }
+          startupProbe:  # 1er démarrage : téléchargement des modèles
+            httpGet: { path: /health, port: 8000 }
+            periodSeconds: 10
+            failureThreshold: 90
+          readinessProbe:
+            httpGet: { path: /health, port: 8000 }
+            periodSeconds: 10
+          livenessProbe:
+            tcpSocket: { port: 8000 }
+            periodSeconds: 20
+          volumeMounts:
+            - { name: models, mountPath: /models }
+            - { name: corpus, mountPath: /app/data, readOnly: true }
+      volumes:
+        - name: models
+          persistentVolumeClaim: { claimName: models }
+        - name: corpus
+          persistentVolumeClaim: { claimName: corpus }
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: api
+  namespace: bankmind
+spec:
+  selector: { app: api }
+  ports: [{ port: 8000, targetPort: 8000 }]
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: api
+  namespace: bankmind
+spec:
+  scaleTargetRef: { apiVersion: apps/v1, kind: Deployment, name: api }
+  minReplicas: 1
+  maxReplicas: 3
+  metrics:
+    - type: Resource
+      resource:
+        name: cpu
+        target: { type: Utilization, averageUtilization: 70 }
